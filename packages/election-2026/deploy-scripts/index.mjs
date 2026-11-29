@@ -4,7 +4,7 @@ const releaseTarget = process.env.NEXT_PUBLIC_RELEASE_TARGET
 const buckets = {
   'dev-mirrorMedia': 'mirrormedia-nonprod-statics-dev',
   mirrorMedia: 'v3-statics.mirrormedia.mg',
-  'dev-mirrorTV': 'v2-static-mnews-tw-dev',
+  'dev-mirrorTV': 'mirrortv-nonprod-statics-dev',
   mirrorTV: 'v2-static-mnews-tw-prod',
   'dev-mirrorDaily': 'statics-dev.mirrordaily.news',
   mirrorDaily: 'statics-prod.mirrordaily.news',
