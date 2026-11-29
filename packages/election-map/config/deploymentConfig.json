@@ -32,7 +32,7 @@
     },
     "mirror-daily": {
       "dev": {
-        "bucket": "gs://statics-dev.mirrordaily.news/projects/dev-taiwan-elections",
+        "bucket": "gs://mirrordaily-nonprod-statics-dev/projects/dev-taiwan-elections",
         "cacheControl": "no-store"
       },
       "prod": {

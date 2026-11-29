@@ -6,7 +6,7 @@ const buckets = {
   mirrorMedia: 'v3-statics.mirrormedia.mg',
   'dev-mirrorTV': 'mirrortv-nonprod-statics-dev',
   mirrorTV: 'v2-static-mnews-tw-prod',
-  'dev-mirrorDaily': 'statics-dev.mirrordaily.news',
+  'dev-mirrorDaily': 'mirrordaily-nonprod-statics-dev',
   mirrorDaily: 'statics-prod.mirrordaily.news',
 }
 

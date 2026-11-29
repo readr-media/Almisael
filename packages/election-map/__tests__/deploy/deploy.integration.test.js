@@ -71,7 +71,7 @@ describe('Deploy Script Integration Tests', () => {
       'mirror-media-prod-out': 'gs://v3-statics.mirrormedia.mg/projects/taiwan-elections',
       'mirror-tv-dev-out': 'gs://static-mnews-tw-dev/projects/dev-taiwan-elections',
       'mirror-tv-prod-out': 'gs://static-mnews-tw-prod/projects/taiwan-elections',
-      'mirror-daily-dev-out': 'gs://statics-dev.mirrordaily.news/projects/dev-taiwan-elections',
+      'mirror-daily-dev-out': 'gs://mirrordaily-nonprod-statics-dev/projects/dev-taiwan-elections',
       'mirror-daily-prod-out': 'gs://statics-prod.mirrordaily.news/projects/taiwan-elections'
     }
 
@@ -109,7 +109,7 @@ describe('Deploy Script Integration Tests', () => {
       'readr-media-prod-out': 'gsutil -h "Cache-Control:no-store" -m cp -r ./readr-media-prod-out/* gs://readr-coverage/project/3/taiwan-elections',
       'mirror-tv-dev-out': 'gsutil -h "Cache-Control:no-store" -m cp -r ./mirror-tv-dev-out/* gs://static-mnews-tw-dev/projects/dev-taiwan-elections',
       'mirror-tv-prod-out': 'gsutil -h "Cache-Control:no-store" -m cp -r ./mirror-tv-prod-out/* gs://static-mnews-tw-prod/projects/taiwan-elections',
-      'mirror-daily-dev-out': 'gsutil -h "Cache-Control:no-store" -m cp -r ./mirror-daily-dev-out/* gs://statics-dev.mirrordaily.news/projects/dev-taiwan-elections',
+      'mirror-daily-dev-out': 'gsutil -h "Cache-Control:no-store" -m cp -r ./mirror-daily-dev-out/* gs://mirrordaily-nonprod-statics-dev/projects/dev-taiwan-elections',
       'mirror-daily-prod-out': 'gsutil -h "Cache-Control:no-store" -m cp -r ./mirror-daily-prod-out/* gs://statics-prod.mirrordaily.news/projects/taiwan-elections',
       'mirror-media-dev-out': 'gsutil -h "Cache-Control:no-store" -m cp -r ./mirror-media-dev-out/* gs://mirrormedia-nonprod-statics-dev/projects/dev-taiwan-elections',
       'mirror-media-prod-out': 'gsutil -h "Cache-Control:no-store" -m cp -r ./mirror-media-prod-out/* gs://v3-statics.mirrormedia.mg/projects/taiwan-elections'

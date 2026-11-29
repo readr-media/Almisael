@@ -22,7 +22,7 @@ switch (releaseTarget) {
     execCommand = `gsutil -m cp -r ./out/${releaseTarget}/* gs://readr-coverage/project/3/${projectName}`
     break
   case 'dev-mirrorDaily':
-    execCommand = `gsutil -m cp -r ./out/${releaseTarget}/* gs://statics-dev.mirrordaily.news/projects/${projectName}`
+    execCommand = `gsutil -m cp -r ./out/${releaseTarget}/* gs://mirrordaily-nonprod-statics-dev/projects/${projectName}`
     break
   case 'mirrorDaily':
     execCommand = `gsutil -m cp -r ./out/${releaseTarget}/* gs://statics-prod.mirrordaily.news/projects/${projectName}`
